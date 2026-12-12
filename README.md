@@ -24,33 +24,33 @@ All models below are designed to print flat without supports (`0.20 mm` layer he
 
 ### 1. Toolhead Pen Plotter Mounts
 - **Bambu Lab A1 / A1 Mini Toolhead Pen Plotter Mount (No-Mod Snap-On)**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+  - STL: [stl/bambu_a1_pen_plotter_mount.stl](stl/bambu_a1_pen_plotter_mount.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Guide: [3dplotter.app/bambu-lab-a1-pen-plotter](https://3dplotter.app/bambu-lab-a1-pen-plotter)
-- **Bambu Lab A1 / A1 mini Spring-Loaded Pen Holder**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+- **Bambu Lab A1 / A1 mini Magnetic Pen Holder**
+  - STL: [stl/Bambu_A1_A1mini_Magnetic_Pen_Holder.stl](stl/Bambu_A1_A1mini_Magnetic_Pen_Holder.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Guide: [3dplotter.app/bambu-lab-a1-mini-pen-plotter](https://3dplotter.app/bambu-lab-a1-mini-pen-plotter)
 - **Bambu Lab P1S / X1C Pen Plotter Holder + 15mm Z-Offset Spacer**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+  - STL: [stl/bambu_p1s_x1c_pen_holder.stl](stl/bambu_p1s_x1c_pen_holder.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Guide: [3dplotter.app/bambu-lab-p1s-pen-plotter](https://3dplotter.app/bambu-lab-p1s-pen-plotter)
 - **Prusa MK4 Nextruder Pen Plotter Attachment (Quick-Release)**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+  - STL: [stl/prusa_mk4_pen_mount.stl](stl/prusa_mk4_pen_mount.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Guide: [3dplotter.app/prusa-mk4-pen-plotter](https://3dplotter.app/prusa-mk4-pen-plotter)
 
 ### 2. Calibration Rulers & Bed Alignment Jigs
-- **Universal 3D Printer Pen Plotter XY Offset Calibration Ruler**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+- **Universal 3D Printer Pen Plotter Centering & XY Offset Tool**
+  - STL: [stl/Universal_3D_Printer_Pen_Centering_Tool.stl](stl/Universal_3D_Printer_Pen_Centering_Tool.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Studio: [3dplotter.app/studio](https://3dplotter.app/studio)
 - **4-Corner Paper Clamps & Calibration Cross Ruler**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+  - STL: [stl/paper_clamps_and_ruler.stl](stl/paper_clamps_and_ruler.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Studio: [3dplotter.app/studio](https://3dplotter.app/studio)
 - **A6 / 5x7" Greeting Card & Envelope Magnetic Bed Alignment Jig**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+  - STL: [stl/greeting_card_bed_jig.stl](stl/greeting_card_bed_jig.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Workflow: [3dplotter.app/3d-printer-handwriting-cards](https://3dplotter.app/3d-printer-handwriting-cards)
-- **A6 Holiday Card Corner Jig & 2.0mm Pen Plotter Z-Offset Gauge**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+- **A6 Holiday Card Corner Alignment Jig**
+  - STL: [stl/A6_Holiday_Card_Alignment_Jig.stl](stl/A6_Holiday_Card_Alignment_Jig.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Workflow: [3dplotter.app/christmas-card-3d-printer-pen-plotter](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
 - **Spiral Christmas Tree Greeting Card Holder**
-  - Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
+  - STL: [stl/spiral_christmas_tree_card_holder.stl](stl/spiral_christmas_tree_card_holder.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
   - Workflow: [3dplotter.app/christmas-card-3d-printer-pen-plotter](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
 
 ---
