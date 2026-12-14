@@ -1,4 +1,14 @@
-# 3D Printer Pen Plotter Presets
+## 🎄 Holiday & Christmas Pen Plotting Templates (2026)
+Ready-to-plot presets for **A6 Folded Christmas Cards**, **6-Up Gift Tags**, and **Holiday Envelopes**:
+👉 [Open Christmas Card & Gift Tag Presets in 3DPlotter.app](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
+
+## 🖨️ Supported Printer Bed & G-Code Presets
+- **Bambu Lab**: A1 (`256×256`), A1 mini (`180×180`), P1S / X1C (`256×256` with top-glass & cutter clearance notes)
+- **Creality**: Ender-3 V3 SE / KE (`220×220`), K1 / K1C (`220×220` Klipper safe Z-hop)
+- **Prusa**: MK4 (`250×210`), MINI+ (`180×180`)
+- **Elegoo & Anycubic**: Neptune 4 / 4 Pro (`225×225`), Kobra 2 / 3 (`220×220` / `250×250`)
+-
+- # 3D Printer Pen Plotter Presets
 
 Starter presets, calibration references, and printable hardware mounts/jigs for turning 3D printers into 2D pen plotters using [3D Plotter App](https://3dplotter.app/studio).
 
