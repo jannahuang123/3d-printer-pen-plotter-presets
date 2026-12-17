@@ -1,72 +1,43 @@
-## 🎄 Holiday & Christmas Pen Plotting Templates (2026)
-Ready-to-plot presets for **A6 Folded Christmas Cards**, **6-Up Gift Tags**, and **Holiday Envelopes**:
-👉 [Open Christmas Card & Gift Tag Presets in 3DPlotter.app](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
+# 3D Printer Pen Plotter Presets & Cold-Start G-Code Templates
 
-## 🖨️ Supported Printer Bed & G-Code Presets
-- **Bambu Lab**: A1 (`256×256`), A1 mini (`180×180`), P1S / X1C (`256×256` with top-glass & cutter clearance notes)
-- **Creality**: Ender-3 V3 SE / KE (`220×220`), K1 / K1C (`220×220` Klipper safe Z-hop)
-- **Prusa**: MK4 (`250×210`), MINI+ (`180×180`)
-- **Elegoo & Anycubic**: Neptune 4 / 4 Pro (`225×225`), Kobra 2 / 3 (`220×220` / `250×250`)
--
-- # 3D Printer Pen Plotter Presets
+Ready-to-use, cold-motion G-code startup headers, bed exclusion notes, and recommended Z-hop/feedrate presets for converting popular 3D printers into 2D pen plotters.
 
-Starter presets, calibration references, and printable hardware mounts/jigs for turning 3D printers into 2D pen plotters using [3D Plotter App](https://3dplotter.app/studio).
-
-> **Safety & Dry-Run Note:** Always verify pen clearance, spring travel, and parking paths with a raised-pen dry run before plotting with ink. Independent community presets—not affiliated with or endorsed by any printer manufacturer.
+Generate full SVG-to-Gcode files (with dry-run previews, single-line text, and automatic bed-bound safety checks) directly in your browser at **[3DPlotter.app](https://3dplotter.app/)**.
 
 ---
 
-## Supported Printers & Setup Guides
+## Supported Printers & Presets
 
-| Printer / Platform | Bed / Notes | Setup & Preset Guide |
-| :--- | :--- | :--- |
-| **Bambu Lab A1** | 256 × 256 mm moving bed | [3dplotter.app/bambu-lab-a1-pen-plotter](https://3dplotter.app/bambu-lab-a1-pen-plotter) |
-| **Bambu Lab A1 mini** | 180 × 180 mm compact bed | [3dplotter.app/bambu-lab-a1-mini-pen-plotter](https://3dplotter.app/bambu-lab-a1-mini-pen-plotter) |
-| **Bambu Lab P1S / X1C** | Enclosed bed & corner clearance | [3dplotter.app/bambu-lab-p1s-pen-plotter](https://3dplotter.app/bambu-lab-p1s-pen-plotter) |
-| **Original Prusa MK4** | 250 × 210 mm Nextruder | [3dplotter.app/prusa-mk4-pen-plotter](https://3dplotter.app/prusa-mk4-pen-plotter) |
-| **Ender-3 V3 SE & Custom** | Marlin / Klipper & custom beds | [3dplotter.app](https://3dplotter.app/) |
+### Bambu Lab
+* **[Bambu Lab A1 / A1 mini Pen Plotter Guide](https://3dplotter.app/bambu-lab-a1-mini-pen-plotter)** (`180×180 mm` / `256×256 mm` open gantry)
+* **[Bambu Lab P1S Pen Plotter G-Code Generator](https://3dplotter.app/bambu-lab-p1s-pen-plotter)** (`256×256 mm` CoreXY, enclosed — front-left `18×28 mm` exclusion zone note)
+* **[Bambu Lab X1C Pen Plotter G-Code Generator](https://3dplotter.app/bambu-lab-x1c-pen-plotter)** (`256×256 mm` CoreXY, enclosed — lid clearance & cold-start notes)
 
----
+### Creality
+* **[Creality Ender-3 V3 SE / KE Pen Plotter Guide](https://3dplotter.app/creality-ender-3-v3-se-pen-plotter)** (`220×220 mm` Marlin, skips `G29` CR-Touch crash)
+* **[Creality K1 / K1C Pen Plotter Guide](https://3dplotter.app/creality-k1-pen-plotter)** (`220×220 mm` Klipper CoreXY, `M106 S0` fan off)
 
-## Printable Mounts, Jigs & Calibration Models (9 Models)
+### Elegoo
+* **[Elegoo Neptune 4 / 4 Pro Pen Plotter Guide](https://3dplotter.app/elegoo-neptune-4-pen-plotter)** (`225×225 mm` Klipper, rear fan bar clearance note)
 
-All models below are designed to print flat without supports (`0.20 mm` layer height, `3` perimeters, PLA/PETG recommended):
-
-### 1. Toolhead Pen Plotter Mounts
-- **Bambu Lab A1 / A1 Mini Toolhead Pen Plotter Mount (No-Mod Snap-On)**
-  - STL: [stl/bambu_a1_pen_plotter_mount.stl](stl/bambu_a1_pen_plotter_mount.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Guide: [3dplotter.app/bambu-lab-a1-pen-plotter](https://3dplotter.app/bambu-lab-a1-pen-plotter)
-- **Bambu Lab A1 / A1 mini Magnetic Pen Holder**
-  - STL: [stl/Bambu_A1_A1mini_Magnetic_Pen_Holder.stl](stl/Bambu_A1_A1mini_Magnetic_Pen_Holder.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Guide: [3dplotter.app/bambu-lab-a1-mini-pen-plotter](https://3dplotter.app/bambu-lab-a1-mini-pen-plotter)
-- **Bambu Lab P1S / X1C Pen Plotter Holder + 15mm Z-Offset Spacer**
-  - STL: [stl/bambu_p1s_x1c_pen_holder.stl](stl/bambu_p1s_x1c_pen_holder.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Guide: [3dplotter.app/bambu-lab-p1s-pen-plotter](https://3dplotter.app/bambu-lab-p1s-pen-plotter)
-- **Prusa MK4 Nextruder Pen Plotter Attachment (Quick-Release)**
-  - STL: [stl/prusa_mk4_pen_mount.stl](stl/prusa_mk4_pen_mount.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Guide: [3dplotter.app/prusa-mk4-pen-plotter](https://3dplotter.app/prusa-mk4-pen-plotter)
-
-### 2. Calibration Rulers & Bed Alignment Jigs
-- **Universal 3D Printer Pen Plotter Centering & XY Offset Tool**
-  - STL: [stl/Universal_3D_Printer_Pen_Centering_Tool.stl](stl/Universal_3D_Printer_Pen_Centering_Tool.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Studio: [3dplotter.app/studio](https://3dplotter.app/studio)
-- **4-Corner Paper Clamps & Calibration Cross Ruler**
-  - STL: [stl/paper_clamps_and_ruler.stl](stl/paper_clamps_and_ruler.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Studio: [3dplotter.app/studio](https://3dplotter.app/studio)
-- **A6 / 5x7" Greeting Card & Envelope Magnetic Bed Alignment Jig**
-  - STL: [stl/greeting_card_bed_jig.stl](stl/greeting_card_bed_jig.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Workflow: [3dplotter.app/3d-printer-handwriting-cards](https://3dplotter.app/3d-printer-handwriting-cards)
-- **A6 Holiday Card Corner Alignment Jig**
-  - STL: [stl/A6_Holiday_Card_Alignment_Jig.stl](stl/A6_Holiday_Card_Alignment_Jig.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Workflow: [3dplotter.app/christmas-card-3d-printer-pen-plotter](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
-- **Spiral Christmas Tree Greeting Card Holder**
-  - STL: [stl/spiral_christmas_tree_card_holder.stl](stl/spiral_christmas_tree_card_holder.stl) | Printables: `[PASTE_PRINTABLES_URL]` | MakerWorld: `[PASTE_MAKERWORLD_URL]`
-  - Workflow: [3dplotter.app/christmas-card-3d-printer-pen-plotter](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
+### Prusa
+* **[Prusa MK4 / MK4S Pen Plotter Guide](https://3dplotter.app/prusa-mk4-pen-plotter)** (`250×210 mm` Nextruder, skips `G29` Loadcell nozzle tap)
 
 ---
 
-## Generate & Preview G-Code Online
+## Cold-Start G-Code Templates (`presets/`)
 
-- **Plotting Studio (SVG, Single-Line Text, Hatch Fill & Batch ZIP):** [3dplotter.app/studio](https://3dplotter.app/studio)
-- **Handwriting & Batch Cards:** [3dplotter.app/3d-printer-handwriting-cards](https://3dplotter.app/3d-printer-handwriting-cards)
-- **Holiday & Christmas Card Plotting:** [3dplotter.app/christmas-card-3d-printer-pen-plotter](https://3dplotter.app/christmas-card-3d-printer-pen-plotter)
+All templates in `/presets` disable nozzle/bed heaters (`M104 S0`, `M140 S0`), disable part-cooling fans (`M106 S0`), strip filament purge lines, and raise Z before XY travel moves.
+
+| Printer | Bed Size | Safe Plot Area | Default Z-Hop | Draw / Travel | Template File |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Bambu Lab P1S / X1C | `256 × 256 mm` | `~220 × 228 mm` | `3.0 mm` | `2400 / 6000` | `presets/bambu-lab-p1s-x1c-cold-start.gcode` |
+| Creality Ender-3 V3 SE / KE | `220 × 220 mm` | `~185 × 205 mm` | `3.0 mm` | `2000 / 5000` | `presets/creality-ender-3-v3-se-cold-start.gcode` |
+| Creality K1 / K1C | `220 × 220 mm` | `~185 × 205 mm` | `3.0 mm` | `2400 / 6000` | `presets/creality-k1-cold-start.gcode` |
+| Elegoo Neptune 4 / 4 Pro | `225 × 225 mm` | `~190 × 210 mm` | `3.0 mm` | `2200 / 5500` | `presets/elegoo-neptune-4-cold-start.gcode` |
+| Prusa MK4 / MK4S | `250 × 210 mm` | `~215 × 195 mm` | `3.0 mm` | `2200 / 5500` | `presets/prusa-mk4-cold-start.gcode` |
+
+---
+
+## Safety Disclaimer
+Always perform a **cap-on dry run** with your hand near the power switch before plotting with ink. Verify your pen holder's X/Y offset from the nozzle tip using the free 50mm calibration preview at [3DPlotter.app/studio](https://3dplotter.app/studio).
