@@ -1,0 +1,19 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local credentials and databases
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+
+# Local build and editor files
+node_modules/
+.output/
+.nitro/
+.DS_Store
+*.log

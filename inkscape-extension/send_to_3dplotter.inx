@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<inkscape-extension xmlns="http://www.inkscape.org/namespace/inkscape/extension">
+  <name>Send to 3DPlotter.app</name>
+  <id>app.3dplotter.send</id>
+  <param name="scope" type="optiongroup" appearance="combo" gui-text="Export scope">
+    <option value="selection">Selected objects only (fallback to entire document if nothing selected)</option>
+    <option value="document">Entire document</option>
+  </param>
+  <param name="printer_preset" type="optiongroup" appearance="combo" gui-text="Printer preset">
+    <option value="default">Choose in browser</option>
+    <option value="bambu-a1">Bambu Lab A1 / A1 mini</option>
+    <option value="ender-3">Creality Ender-3 V3 / K1</option>
+    <option value="neptune-4">Elegoo Neptune 4</option>
+    <option value="kobra">Anycubic Kobra 2 / 3</option>
+  </param>
+  <param name="open_browser" type="bool" gui-text="Open 3DPlotter.app in browser after export">true</param>
+  <param name="output_dir" type="path" mode="folder" gui-text="Output folder (optional)"></param>
+  <effect needs-live-preview="false">
+    <object-type>all</object-type>
+    <effects-menu>
+      <submenu name="3DPlotter"/>
+    </effects-menu>
+  </effect>
+  <script>
+    <command location="inx" interpreter="python">send_to_3dplotter.py</command>
+  </script>
+</inkscape-extension>

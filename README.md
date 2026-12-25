@@ -6,6 +6,16 @@ Generate full SVG-to-Gcode files (with dry-run previews, single-line text, and a
 
 ---
 
+## Inkscape Extension (One-Click SVG Export)
+
+Use the free, offline-safe Inkscape extension in [`inkscape-extension/`](./inkscape-extension/) to export your selected paths (or full canvas) as a clean SVG and open **[3DPlotter.app](https://3dplotter.app/?utm_source=github&utm_medium=readme&utm_campaign=inkscape_extension)** with your printer preset ready.
+
+- Compatible with Inkscape 1.2, 1.3, and 1.4
+- Zero background network requests (MIT licensed)
+- Quick setup: copy `send_to_3dplotter.inx` and `send_to_3dplotter.py` into your Inkscape `User extensions` folder — see [`inkscape-extension/README.md`](./inkscape-extension/README.md) for details.
+
+---
+
 ## Supported Printers & Presets
 
 ### Bambu Lab
